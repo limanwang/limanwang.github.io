@@ -188,7 +188,7 @@ layout: page
       &nbsp;<span class="publication-meta">(<sup>&dagger;</sup>equal contribution)</span>
     </div>
     <div class="publication-meta">
-      <em>IEEE Transactions on Robotics (T-RO), 2026, accepted</em>
+      <em>IEEE Transactions on Robotics (T-RO), 2026, published</em>
     </div>
     <div class="publication-links">
       <a href="https://dexremo.github.io">Project Page</a>
