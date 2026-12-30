@@ -178,34 +178,38 @@ layout: page
 <section>
   <h2>Selected Publications</h2>
 
-  <div class="publication featured">
-    <div class="publication-title">
-      <span class="badge-new">New</span>DexRemo: A Force-Sensing Hand Platform and Task Suite for Contact-Rich Removal Manipulation
-    </div>
-    <div>
-      <strong>Liman Wang</strong><sup>&dagger;</sup>, Hanyang Zhong<sup>&dagger;</sup>, Sun Zhaole, Wenting Cao,
-      Babar Jamil, Andy Tyrrell, Shan Luo, Jihong Zhu
-      &nbsp;<span class="publication-meta">(<sup>&dagger;</sup>equal contribution)</span>
-    </div>
-    <div class="publication-meta">
-      <em>IEEE Transactions on Robotics (T-RO), 2026, published</em>
-    </div>
-    <div class="publication-links">
-      <a href="https://dexremo.github.io">Project Page</a>
-      <a href="https://arxiv.org/abs/2611.15981">Preprint</a>
-    </div>
+<div class="publication featured">
+  <div class="publication-title">
+    <span class="badge-new">New</span>DexRemo: A Force-Sensing Hand Platform and Task Suite for Contact-Rich Removal Manipulation
   </div>
+  <div>
+    <strong>Liman Wang</strong><sup>&dagger;</sup>, Hanyang Zhong<sup>&dagger;</sup>, Sun Zhaole, Wenting Cao,
+    Babar Jamil, Andy Tyrrell, Shan Luo, Jihong Zhu
+    &nbsp;<span class="publication-meta">(<sup>&dagger;</sup>equal contribution)</span>
+  </div>
+  <div class="publication-meta">
+    <em>IEEE Transactions on Robotics (T-RO), 2026, published</em>
+  </div>
+  <div class="publication-links">
+    <a href="https://dexremo.github.io">Project Page</a>
+    <a href="https://doi.org/10.1109/TRO.2026.3758964">Proceedings</a>
+    <a href="https://arxiv.org/abs/2611.15981">Preprint</a>
+  </div>
+</div>
 
-  <div class="publication">
-    <div class="publication-title">
-      MLLM-Fabric: Multimodal Large Language Model-Driven Robotic Framework for Fabric Sorting and Selection
-    </div>
-    <div><strong>Liman Wang</strong>, et al.</div>
-    <div class="publication-meta">
-      <em>IEEE Robotics and Automation Letters (RA-L), to be presented at IEEE International Conference on Robotics and Automation (ICRA), 2026</em>
-    </div>
-    <div><a href="https://arxiv.org/abs/2507.04351">Preprint</a></div>
+<div class="publication">
+  <div class="publication-title">
+    MLLM-Fabric: Multimodal Large Language Model-Driven Robotic Framework for Fabric Sorting and Selection
   </div>
+  <div><strong>Liman Wang</strong>, et al.</div>
+  <div class="publication-meta">
+    <em>IEEE Robotics and Automation Letters (RA-L), 2025, presented at IEEE International Conference on Robotics and Automation (ICRA), 2026</em>
+  </div>
+  <div class="publication-links">
+    <a href="https://doi.org/10.1109/LRA.2025.3625506">Proceedings</a>
+    <a href="https://arxiv.org/abs/2507.04351">Preprint</a>
+  </div>
+</div>
 
   <div class="publication">
     <div class="publication-title">
